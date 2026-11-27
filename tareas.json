@@ -1,0 +1,8 @@
+[
+  {
+    "id": 1,
+    "titulo": "Configurar proyecto",
+    "descripcion": "Inicializar API RESTful con Express y JWT",
+    "completada": true
+  }
+]
